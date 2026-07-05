@@ -1,0 +1,66 @@
+{
+  "bot_settings": {
+    "name": "Smart Trading Bot",
+    "version": "1.0.0",
+    "description": "Professional trading bot - 20 yillik tajribali treyder kabi ishlaydi"
+  },
+  "trading_settings": {
+    "symbol": "GOLD",
+    "timeframe": "1m",
+    "account_type": "demo",
+    "leverage": 1.10,
+    "position_size": 1.0
+  },
+  "indicators": {
+    "sma": {
+      "period": 20,
+      "enabled": true
+    },
+    "ema": {
+      "period": 12,
+      "enabled": true
+    },
+    "rsi": {
+      "period": 14,
+      "overbought": 70,
+      "oversold": 30,
+      "enabled": true
+    },
+    "macd": {
+      "fast": 12,
+      "slow": 26,
+      "signal": 9,
+      "enabled": true
+    },
+    "bollinger_bands": {
+      "period": 20,
+      "std_dev": 2,
+      "enabled": true
+    }
+  },
+  "risk_management": {
+    "stop_loss_percent": 2.0,
+    "take_profit_percent": 5.0,
+    "max_daily_loss": 500,
+    "max_open_positions": 5
+  },
+  "broker": {
+    "name": "MetaTrader5",
+    "server": "demo.mt5.com",
+    "account_number": "YOUR_ACCOUNT_NUMBER",
+    "password": "YOUR_PASSWORD"
+  },
+  "notifications": {
+    "telegram_enabled": false,
+    "telegram_token": "YOUR_TELEGRAM_BOT_TOKEN",
+    "telegram_chat_id": "YOUR_CHAT_ID",
+    "email_enabled": false,
+    "email_address": "your_email@example.com"
+  },
+  "logging": {
+    "log_level": "INFO",
+    "log_file": "logs/trading_bot.log",
+    "max_log_size_mb": 10,
+    "backup_count": 5
+  }
+}
