@@ -51,9 +51,9 @@
     "password": "YOUR_PASSWORD"
   },
   "notifications": {
-    "telegram_enabled": false,
-    "telegram_token": "YOUR_TELEGRAM_BOT_TOKEN",
-    "telegram_chat_id": "YOUR_CHAT_ID",
+    "telegram_enabled": true,
+    "telegram_token": "7935392259:AAE-YtzkSm356GGJAOxr6ms1NHys2rpYJAc",
+    "telegram_chat_id": "1999635628",
     "email_enabled": false,
     "email_address": "your_email@example.com"
   },
